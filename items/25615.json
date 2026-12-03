@@ -1,0 +1,8 @@
+{
+    "name": "Heat-proof vessel",
+    "id": 25615,
+    "members": false,
+    "examine": "Prevents the water from evaporating!",
+    "value": 1,
+    "weight": 4.0
+}
