@@ -1,0 +1,8 @@
+{
+    "name": "Letter from santa",
+    "id": 35080,
+    "members": false,
+    "examine": "A letter from Santa.",
+    "value": 1,
+    "weight": 0.01
+}

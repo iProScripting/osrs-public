@@ -1,0 +1,11 @@
+{
+    "name": "Pyjama bottoms",
+    "id": 35094,
+    "members": false,
+    "examine": "Some cosy pyjama bottoms.",
+    "value": 30,
+    "weight": 2.267,
+    "equipment": {
+        "slot": "LEGS"
+    }
+}

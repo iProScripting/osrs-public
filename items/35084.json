@@ -1,0 +1,17 @@
+{
+    "name": "Wrapping paper",
+    "id": 35084,
+    "members": false,
+    "examine": "A tube of wrapping paper, ready to bonk unsuspecting foes.",
+    "value": 30,
+    "weight": 2.267,
+    "equipment": {
+        "stabAttack": -100,
+        "slashAttack": -100,
+        "crushAttack": -100,
+        "strength": -100,
+        "slot": "WEAPON",
+        "attackSpeed": 4,
+        "combatStyle": "BLUNT"
+    }
+}

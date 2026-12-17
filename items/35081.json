@@ -1,0 +1,8 @@
+{
+    "name": "Magic dust",
+    "id": 35081,
+    "members": false,
+    "examine": "Dust imbued with an evil yet Christmassy magic.",
+    "value": 1,
+    "weight": 0.19
+}

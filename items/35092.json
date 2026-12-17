@@ -1,0 +1,11 @@
+{
+    "name": "Pyjama top",
+    "id": 35092,
+    "members": false,
+    "examine": "A cosy pyjama top.",
+    "value": 30,
+    "weight": 2.267,
+    "equipment": {
+        "slot": "BODY"
+    }
+}
